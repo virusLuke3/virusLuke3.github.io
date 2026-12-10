@@ -18,6 +18,7 @@ Beyond research, I actively participate in blockchain and AI hackathons. I parti
 
 # 🔥 News
 
+- *2026.11*: Released **[Polymarket Personal Agent](https://github.com/SuperPolyrio/pm-personal-agent)**, a Telegram and command-line assistant for researching prediction markets.
 - *2026.10*: **Protected Exercise for Bridgeless Cross-Chain Options** accepted by *IEEE Transactions on Dependable and Secure Computing (TDSC)*.
 - *2026.10*: New preprint on identifying, understanding, and evaluating **smart money in prediction markets**, going beyond simple profit rankings.
 - *2026.10*: Two new preprints on on-chain finance — a **DeFi yield-derivative tail-risk framework** and a **blockchain oracle accountability dataset**. See [Publications](#publications).
@@ -201,6 +202,7 @@ FS2M: Fuzzy Smart IoT Device Pairing Protocol via Speak to Microphone
 
 # 🛠 Projects
 
+- **[Polymarket Personal Agent](https://github.com/SuperPolyrio/pm-personal-agent)**. A research assistant for analyzing order books and trade history, checking market settlement rules, and setting up alerts from natural-language requests.
 - **[PolyMonitor](https://www.polymonitor.club/)**. A live workspace on the Polymarket lifecycle data: prices, fills, oracle events, and macro context. [Code](https://github.com/virusLuke3/polymonitor)
 - **[AlphaForgeBench](https://github.com/finbrain-lab-hkustgz/AlphaForgeBench)**. Benchmark and backtest harness for language models that synthesize executable trading strategies. [Paper](https://arxiv.org/abs/2602.18481)
 - **[Deep AMM Events](https://github.com/finbrain-lab-hkustgz/Deep-AMM-Events)**. Code and preprocessed data for event-aware forecasting on four AMM protocols. [Poster](https://finbrain-lab-hkustgz.github.io/Deep-AMM-Events/) / [Paper](https://arxiv.org/abs/2604.20374)
